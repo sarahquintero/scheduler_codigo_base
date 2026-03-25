@@ -1,0 +1,39 @@
+set term pngcairo dashed size 1024,768
+set output '1rr.png'
+set style fill solid
+set xrange [0:15]
+set yrange [0:4]
+unset ytics
+set title 'Planificacion'
+set ytics('p1' 1,'p2' 2,'p3' 3)
+set xtics 1
+unset key
+set xlabel 'Tiempo'
+set ylabel 'Proceso'
+set style line 1 lt 1 lw 2 lc rgb '#00ff00'
+set style line 2 lt 1 lw 2 lc rgb '#00ff00'
+set style line 3 lt 1 lw 1 lc rgb '#202020'
+set style arrow 1 heads size screen 0.008,90 ls 1
+set style arrow 2 heads size screen 0.008,100 ls 2
+set style arrow 3 heads size screen 0.008,100 ls 3
+set arrow 1 from 0,1 to 2,1 as 1
+set arrow 2 from 2,1 to 4,1 as 3
+set arrow 3 from 4,1 to 6,1 as 3
+set arrow 4 from 6,1 to 8,1 as 1
+set arrow 5 from 8,1 to 10,1 as 3
+set arrow 6 from 10,1 to 12,1 as 3
+set arrow 7 from 12,1 to 13,1 as 1
+set arrow 8 from 2,2 to 4,2 as 3
+set arrow 9 from 4,2 to 6,2 as 1
+set arrow 10 from 6,2 to 8,2 as 3
+set arrow 11 from 8,2 to 10,2 as 3
+set arrow 12 from 10,2 to 12,2 as 1
+set arrow 13 from 1,3 to 2,3 as 3
+set arrow 14 from 2,3 to 4,3 as 1
+set arrow 15 from 4,3 to 6,3 as 3
+set arrow 16 from 6,3 to 8,3 as 3
+set arrow 17 from 8,3 to 10,3 as 1
+set arrow 18 from 10,3 to 12,3 as 3
+set arrow 19 from 12,3 to 13,3 as 3
+set arrow 20 from 13,3 to 14,3 as 1
+plot NaN

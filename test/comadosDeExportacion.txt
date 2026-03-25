@@ -1,0 +1,5 @@
+PS C:\Users\SARAH\Downloads\scheduler_codigo_base\scheduler_codigo_base> cd C:\Users\SARAH\Downloads\scheduler_codigo_base\scheduler_codigo_base\test
+
+PS C:\Users\SARAH\Downloads\scheduler_codigo_base\scheduler_codigo_base\test> "C:\Program Files\gnuplot\bin\gnuplot.exe"
+
+PS C:\Users\SARAH\Downloads\scheduler_codigo_base\scheduler_codigo_base\test> & "C:\Program Files\gnuplot\bin\gnuplot.exe" exportar.plt
